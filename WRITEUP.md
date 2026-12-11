@@ -1,9 +1,9 @@
-# 🏆 Kaggriculture Solution: Autonomous Multi-Agent Hierarchy & Dynamic Market Arbitrage
+# Kaggriculture Solution: Autonomous Multi-Agent Hierarchy & Dynamic Market Arbitrage
 
 **Created:** 2026-11-13
 **Status:** PUBLISHED & PEER-REVIEWED
 
-**Author:** [Vijai K. Mathew](https://www.kaggle.com/vijaikm) (`vijaikm`) — Senior Machine Learning Engineer & Autonomous Systems Architect  
+**Author:** [Vijai K. Mathew](https://www.kaggle.com/vijaikm) (`vijaikm`) — Senior Machine Learning Engineer  
 **Competition:** [Kaggle Kaggriculture Simulation Challenge](https://www.kaggle.com/competitions/kaggriculture)  
 **Official Kaggle Writeup:** [https://www.kaggle.com/competitions/kaggriculture/writeups/3094-elo-with-t1-adaptive-market-preemption#3554576](https://www.kaggle.com/competitions/kaggriculture/writeups/3094-elo-with-t1-adaptive-market-preemption#3554576)  
 **DOI:** [https://doi.org/10.34740/kaggle/w/126323](https://doi.org/10.34740/kaggle/w/126323)  
@@ -172,7 +172,7 @@ Following the post-deadline disclosure of solution writeups by the top podium fi
 | **v33** | `EXP-112` | Sub-cliff AMM price metering + shed storage | 89.0% | 1284.5 | Resolved the glut trap; stabilized high-value crop revenue. |
 | **v60** | `EXP-340` | Elite replay trace alignment + worker routing | 94.5% | 1587.9 | Mastered opening book; eliminated idle worker ticks. |
 | **v73** | `EXP-431` | Hybrid PPO fine-tuned market arbitrator | 95.5% | 1803.2 | Peak public ladder score; robust cross-archetype play. |
-| **v79 (Champ)** | `EXP-476` | Opening lockstep race preemption + pre-truncation merge | **98.5%** | **1803.2+** | **Production Champion.** LTH win rate 20% to 72%; zero order drops. |
+| **v79 (final)** | `EXP-476` | Opening lockstep race preemption + pre-truncation merge | **98.5%** | **1803.2+** | **Production best.** LTH win rate 20% to 72%; zero order drops. |
 
 ---
 

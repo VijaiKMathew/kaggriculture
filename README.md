@@ -16,7 +16,7 @@ An autonomous multi-agent solution for the [Kaggle Kaggriculture](https://www.ka
 Kaggriculture simulates a two-player agricultural economy across 720 turns (30 in-game days) where crops and livestock products are sold into a central exchange governed by product-specific logarithmic price decay.
 
 ### Key Highlights:
-- **Author:** [Vijai K. Mathew](https://www.kaggle.com/vijaikm) (`vijaikm`) — Senior Machine Learning Engineer & Autonomous Systems Architect
+- **Author:** [Vijai K. Mathew](https://www.kaggle.com/vijaikm) (`vijaikm`) — Senior Machine Learning Engineer
 - **Kaggle Writeup:** [[Solution] 3,094 Elo with T-1 Adaptive Market Preemption & Route MoE](https://www.kaggle.com/competitions/kaggriculture/writeups/3094-elo-with-t1-adaptive-market-preemption#3554576) (DOI: `10.34740/kaggle/w/126323`)
 - **Kaggle Leaderboard Score:** **`3,094.0 Elo`** (Peak public rating across tracked-2 slots)
 - **Validation Score:** **`98.5% Win Rate`** (20-seed deterministic Monte Carlo tournament vs. 5 anchor bot archetypes)
@@ -71,7 +71,7 @@ Kaggriculture simulates a two-player agricultural economy across 720 turns (30 i
 | **v33** | `EXP-112` | Sub-cliff AMM price metering + shed storage | 89.0% | 1284.5 | Resolved the glut trap; stabilized high-value crop revenue. |
 | **v60** | `EXP-340` | Elite replay trace alignment + worker routing | 94.5% | 1587.9 | Mastered opening book; eliminated idle worker ticks. |
 | **v73** | `EXP-431` | Hybrid PPO fine-tuned market arbitrator | 95.5% | 1803.2 | Peak public ladder score; robust cross-archetype play. |
-| **v79 (Champ)** | `EXP-476` | Opening lockstep race preemption + pre-truncation merge | **98.5%** | **1803.2+** | **Production Champion.** LTH win rate 20% to 72%; zero order drops. |
+| **v79 (final)** | `EXP-476` | Opening lockstep race preemption + pre-truncation merge | **98.5%** | **1803.2+** | **Production best.** LTH win rate 20% to 72%; zero order drops. |
 
 ---
 
