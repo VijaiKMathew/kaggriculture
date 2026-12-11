@@ -1,0 +1,39 @@
+{
+  "repo": "kaggriculture",
+  "out": "docs/index.html",
+  "title": "Kaggriculture: a farming and market agent that sells below the price cliff",
+  "eyebrow": "Kaggle simulation · 2026",
+  "lead": "A two-player farming agent for the Kaggle Kaggriculture challenge. It paces sales below each crop's price cliff, couples animals and crops into one economy, and was built through 476 gated experiments.",
+  "metrics": [
+    {"value": "3,094 Elo", "label": "Peak public rating, from the Kaggle writeup", "source": "https://www.kaggle.com/competitions/kaggriculture/writeups/3094-elo-with-t1-adaptive-market-preemption"},
+    {"value": "98.5%", "label": "Win rate, local 20-seed tournament vs 5 bot types", "source": "https://github.com/VijaiKMathew/kaggriculture/blob/main/WRITEUP.md"},
+    {"value": "12.4 ms", "label": "Median turn latency, local (limit 500 ms)", "source": "https://github.com/VijaiKMathew/kaggriculture/blob/main/README.md"}
+  ],
+  "tools": ["Python", "NumPy", "JAX", "Gymnasium", "PPO", "Git worktrees"],
+  "problem": "Kaggriculture simulates a two-player farm economy over 720 turns. Crops and animal products sell into a shared exchange where each product's price decays sharply as supply arrives. Bots that sell everything at harvest crash their own prices. The agent also has to act within a 10-order-per-turn limit and a 500 ms turn budget.",
+  "figure": {
+    "src": "https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F648464%2Fc7ff12b7e51998f2613666f7836645e3%2Ffigure0_system_hld.png?generation=1794550950088041&alt=media",
+    "alt": "Pipeline diagram: observation ingestion, a distilled tactical policy, market pacing, order consolidation before the 10-order limit, and a final legality check.",
+    "caption": "Each turn passes through five stages: read the board, pick tactics, pace sales, merge orders before truncation, then check every action is legal."
+  },
+  "decisions": [
+    ["Store harvests in sheds and sell 3 to 6 units per turn", "Prices stay near 85 to 95% of peak, but the agent carries inventory risk if the game ends early."],
+    ["Treat wheat as animal feed, not as income", "Animals compound a daily care bonus and supply fertilizer, at the cost of 8 to 12 tiles reserved for wheat."],
+    ["Copy opening moves mined from 100,000+ replay transitions", "Win rate against rush bots rose from 20% to 72%, but the opening is tuned to the replays seen."],
+    ["Merge duplicate orders before the 10-order cut", "Recovers 2 to 4 order slots a turn; the earlier merge-after-cut version (`EXP-449`) gained nothing."],
+    ["Gate every experiment: syntax, 100-episode safety sweep, latency, 20-seed tournament", "Slower iteration, but no regressions reached the leaderboard."]
+  ],
+  "result": "The agent reached a peak public rating of 3,094 Elo, as reported in the [Kaggle writeup](https://www.kaggle.com/competitions/kaggriculture/writeups/3094-elo-with-t1-adaptive-market-preemption). The 500+ match replay corpus is published as a [Kaggle dataset](https://www.kaggle.com/datasets/vijaikm/kaggriculture-match-replay-corpus) (DOI 10.34740/kaggle/w/126323).",
+  "links": {
+    "writeup": "https://github.com/VijaiKMathew/kaggriculture/blob/main/WRITEUP.md",
+    "code": "https://github.com/VijaiKMathew/kaggriculture",
+    "kaggle": "https://www.kaggle.com/competitions/kaggriculture"
+  },
+  "not_again": [
+    "End-to-end PPO over the full action space: 31% win rate, because it emitted orders that broke the 10-order limit.",
+    "Dumping all stored inventory on day 30: net gold fell 42.5% as prices hit the $1 floor within two turns.",
+    "Merging orders after the engine had already truncated the list (`EXP-449`): no gain at all."
+  ],
+  "reproduce": "git clone https://github.com/VijaiKMathew/kaggriculture.git\ncd kaggriculture\nbash run.sh        # check the agent and configs\npython main.py     # run a deterministic smoke game",
+  "license": "CC BY 4.0"
+}

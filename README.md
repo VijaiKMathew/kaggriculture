@@ -1,17 +1,12 @@
 # Kaggriculture: Autonomous Multi-Agent Hierarchy & Dynamic Market Arbitrage
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Kaggle Writeup](https://img.shields.io/badge/Kaggle_Writeup-Published-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/competitions/kaggriculture/writeups/3094-elo-with-t1-adaptive-market-preemption#3554576)
-[![DOI](https://img.shields.io/badge/DOI-10.34740%2Fkaggle%2Fw%2F126323-blue)](https://doi.org/10.34740/kaggle/w/126323)
-[![Kaggle Score](https://img.shields.io/badge/Kaggle_Score-3094_Elo-blue)](#performance)
-[![Win Rate](https://img.shields.io/badge/CV_Win_Rate-98.5%25-green)](#benchmarks)
+Project page: [vijaikmathew.github.io/kaggriculture](https://vijaikmathew.github.io/kaggriculture/)
 
 An autonomous multi-agent solution for the [Kaggle Kaggriculture](https://www.kaggle.com/competitions/kaggriculture) simulation competition, featuring a learned tactical policy prior, automated market maker (AMM) sub-cliff sales pacing, and deterministic pre-truncation slot hygiene.
 
 ---
 
-## 📌 Technical Summary
+## Technical Summary
 
 Kaggriculture simulates a two-player agricultural economy across 720 turns (30 in-game days) where crops and livestock products are sold into a central exchange governed by product-specific logarithmic price decay.
 
@@ -25,7 +20,7 @@ Kaggriculture simulates a two-player agricultural economy across 720 turns (30 i
 
 ---
 
-## 🏗️ System Architecture & Visual Design
+## System Architecture & Visual Design
 
 ![System High-Level Design](https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F648464%2Fc7ff12b7e51998f2613666f7836645e3%2Ffigure0_system_hld.png?generation=1794550950088041&alt=media)
 
@@ -62,7 +57,7 @@ Kaggriculture simulates a two-player agricultural economy across 720 turns (30 i
 
 ---
 
-## 📊 Innovation Milestones & Quantitative Progression
+## Innovation Milestones & Quantitative Progression
 
 | Version | Identifier | Key Breakthrough | Benchmark Win Rate | Ladder Rating | Production Analysis |
 | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -75,7 +70,7 @@ Kaggriculture simulates a two-player agricultural economy across 720 turns (30 i
 
 ---
 
-## 📈 Empirical Evaluation Visuals
+## Empirical Evaluation Visuals
 
 ### Head-to-Head Win-Rate Matrix Across Opponent Archetypes
 ![Head-to-Head Matrix](https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F648464%2F5b817962657f120e4049fbd3b8f3b632%2Ffigure1_winrate_matrix.png?generation=1794550963966907&alt=media)
@@ -88,7 +83,7 @@ Kaggriculture simulates a two-player agricultural economy across 720 turns (30 i
 
 ---
 
-## ⚡ Quickstart & Reproducibility
+## Quickstart & Reproducibility
 
 ```bash
 # 1. Verify standalone agent syntax and configurations:
@@ -100,7 +95,7 @@ python main.py
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 kaggriculture-public/
@@ -121,7 +116,7 @@ kaggriculture-public/
 
 ---
 
-### 🌐 Related Links
+### Related Links
 - **Comprehensive Solution Writeup:** [WRITEUP.md](WRITEUP.md)
 - **Interactive Portfolio & Architecture Showcase:** [https://vijaikmathew.github.io/kaggriculture/](https://vijaikmathew.github.io/kaggriculture/)
 - **Kaggle Writeup Discussion:** [Kaggle Solution Post #3554576](https://www.kaggle.com/competitions/kaggriculture/writeups/3094-elo-with-t1-adaptive-market-preemption#3554576)
